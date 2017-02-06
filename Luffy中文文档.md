@@ -25,6 +25,7 @@ view的id可通过apk反编译后的 /res/values/public.xml 找到，里面存�
                             "type": "text",
                             "text": "test",
                             "textColor": "#ff0000",
+                            "background": "#ff0000",
                             "textSize": 20,
                             "image": "http://dsdsdd.png",
                             "visibility": 0
@@ -68,6 +69,7 @@ view的id可通过apk反编译后的 /res/values/public.xml 找到，里面存�
 			- `text`:  TextView的文字内容
 			- `textColor`: TextView的文字颜色 "#ff0000"
 			- `textSize`:TextView的文字大小, '20'
+			- `background`:view的背景色, '#ff0000'
             - `image`: 图片链接，不支持本地图片
             - `visibility`: 0 表示 VISIBLE,  4 表示 INVISIBLE, 8 表示 GONE
             - `children`: 子view列表，可用来寻找没有设置id的view，以及listview这样含有重复id的view
